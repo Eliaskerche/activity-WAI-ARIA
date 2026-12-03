@@ -1,0 +1,3 @@
+<?php require_once __DIR__.'/config.php';require_once __DIR__.'/includes/functions.php';$id=(int)($_SESSION['last_order']??0);if(!$id)go('index.php');$pageTitle='Pedido recebido';require __DIR__.'/includes/store_header.php';?>
+<section class="success-page"><div class="success-mark">✓</div><span class="kicker">PEDIDO REGISTRADO</span><h1>Oba! Seu pedido chegou até nós.</h1><p>Seu número de pedido é <b>#<?= $id ?></b>. Esta é uma confirmação de demonstração; a loja ainda não processa pagamentos.</p><a class="btn btn-primary" href="index.php">Voltar para a loja</a></section>
+<?php unset($_SESSION['last_order']);require __DIR__.'/includes/store_footer.php';?>
